@@ -14,8 +14,9 @@ Linux systems and infrastructure. I break things in lab environments, document t
 
 ```text
 building   linux-sysadmin-labs
-focus      linux / systems / infrastructure
-learning   kernel interfaces, networking, incident response
+focus      linux / systems
+learning   kernel, networking
+           incident response
 status     online
 ```
 
