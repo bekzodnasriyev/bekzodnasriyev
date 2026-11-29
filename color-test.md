@@ -40,3 +40,15 @@ $ CONSOLE
 ```shell
 $ SHELL
 ```
+
+<span class="color-fg-danger">UTILDANGER</span>
+
+<span class="color-fg-success">UTILSUCCESS</span>
+
+<span class="color-fg-muted">UTILMUTED</span>
+
+<div class="color-fg-danger">DIVDANGER</div>
+
+<kbd>KBD</kbd>
+
+<mark>MARK</mark>
